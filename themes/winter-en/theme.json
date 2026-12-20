@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "huajuan-eva-winter-en",
+  "name": "Winter in Red",
+  "tagline": "Pigeons rise as the streetlights come on.",
+  "projectPrefix": "Project · ",
+  "projectLabel": "Choose a project",
+  "image": "background.webp",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.61,
+    "focusY": 0.42,
+    "safeArea": "left",
+    "taskMode": "ambient"
+  },
+  "colors": {
+    "background": "#F4E9D6",
+    "panel": "#FBF4E7",
+    "panelAlt": "#E9DBC5",
+    "accent": "#952E22",
+    "accentAlt": "#952E22",
+    "secondary": "#225D57",
+    "highlight": "#225D57",
+    "text": "#203936",
+    "muted": "#57635A",
+    "line": "rgba(32, 57, 54, 0.16)"
+  }
+}
