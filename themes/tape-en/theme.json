@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "huajuan-eva-tape-en",
+  "name": "Endless Summer",
+  "tagline": "Flip the tape. Summer is still playing.",
+  "projectPrefix": "Project · ",
+  "projectLabel": "Choose a project",
+  "image": "background.webp",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.75,
+    "focusY": 0.42,
+    "safeArea": "left",
+    "taskMode": "ambient"
+  },
+  "colors": {
+    "background": "#22261D",
+    "panel": "#303528",
+    "panelAlt": "#191C15",
+    "accent": "#E9ED7B",
+    "accentAlt": "#E9ED7B",
+    "secondary": "#B2D7AC",
+    "highlight": "#B2D7AC",
+    "text": "#F6F2D9",
+    "muted": "#BFBEA4",
+    "line": "rgba(246, 242, 217, 0.16)"
+  }
+}
