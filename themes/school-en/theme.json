@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "huajuan-eva-school-en",
+  "name": "After School",
+  "tagline": "The bell has rung. Light lingers by the window.",
+  "projectPrefix": "Project · ",
+  "projectLabel": "Choose a project",
+  "image": "background.webp",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.65,
+    "focusY": 0.42,
+    "safeArea": "left",
+    "taskMode": "ambient"
+  },
+  "colors": {
+    "background": "#EFEAF1",
+    "panel": "#F9F5F7",
+    "panelAlt": "#E4DDE9",
+    "accent": "#594372",
+    "accentAlt": "#594372",
+    "secondary": "#554177",
+    "highlight": "#554177",
+    "text": "#332D49",
+    "muted": "#695C71",
+    "line": "rgba(51, 45, 73, 0.16)"
+  }
+}
