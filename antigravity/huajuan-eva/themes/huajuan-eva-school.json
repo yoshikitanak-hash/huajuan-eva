@@ -1,0 +1,32 @@
+{
+  "id": "huajuan-eva-school",
+  "label": "EVA · 放課後",
+  "mode": "light",
+  "seeds": {
+    "background": "#EFEAF1",
+    "foreground": "#332D49",
+    "primary": "#594372",
+    "primaryForeground": "#EFEAF1",
+    "sidebar": "#E4DDE9",
+    "card": "#F9F5F7",
+    "link": "#554177",
+    "codeForeground": "#594372",
+    "homeGlow": "#59437222",
+    "border": "#332D4929"
+  },
+  "syntax": {
+    "keyword": "#594372",
+    "string": "#554177",
+    "comment": "#695C71"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/school.webp",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/school.webp",
+      "opacity": 0.32
+    }
+  }
+}

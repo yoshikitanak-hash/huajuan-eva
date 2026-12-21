@@ -1,0 +1,32 @@
+{
+  "id": "huajuan-eva-tape",
+  "label": "EVA · 終わらない夏",
+  "mode": "dark",
+  "seeds": {
+    "background": "#22261D",
+    "foreground": "#F6F2D9",
+    "primary": "#E9ED7B",
+    "primaryForeground": "#22261D",
+    "sidebar": "#191C15",
+    "card": "#303528",
+    "link": "#B2D7AC",
+    "codeForeground": "#E9ED7B",
+    "homeGlow": "#E9ED7B22",
+    "border": "#F6F2D929"
+  },
+  "syntax": {
+    "keyword": "#E9ED7B",
+    "string": "#B2D7AC",
+    "comment": "#BFBEA4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/tape.webp",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/tape.webp",
+      "opacity": 0.32
+    }
+  }
+}

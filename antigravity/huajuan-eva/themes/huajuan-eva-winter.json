@@ -1,0 +1,32 @@
+{
+  "id": "huajuan-eva-winter",
+  "label": "EVA · 赤い冬",
+  "mode": "light",
+  "seeds": {
+    "background": "#F4E9D6",
+    "foreground": "#203936",
+    "primary": "#952E22",
+    "primaryForeground": "#F4E9D6",
+    "sidebar": "#E9DBC5",
+    "card": "#FBF4E7",
+    "link": "#225D57",
+    "codeForeground": "#952E22",
+    "homeGlow": "#952E2222",
+    "border": "#20393629"
+  },
+  "syntax": {
+    "keyword": "#952E22",
+    "string": "#225D57",
+    "comment": "#57635A"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/winter.webp",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/winter.webp",
+      "opacity": 0.32
+    }
+  }
+}

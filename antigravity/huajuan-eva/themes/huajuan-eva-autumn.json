@@ -1,0 +1,32 @@
+{
+  "id": "huajuan-eva-autumn",
+  "label": "EVA · 秋の記憶",
+  "mode": "light",
+  "seeds": {
+    "background": "#F3EFF9",
+    "foreground": "#1F324C",
+    "primary": "#A53328",
+    "primaryForeground": "#F3EFF9",
+    "sidebar": "#E6E1F2",
+    "card": "#FBF9FF",
+    "link": "#385798",
+    "codeForeground": "#A53328",
+    "homeGlow": "#A5332822",
+    "border": "#1F324C29"
+  },
+  "syntax": {
+    "keyword": "#A53328",
+    "string": "#385798",
+    "comment": "#5A627C"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/autumn.webp",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/autumn.webp",
+      "opacity": 0.32
+    }
+  }
+}

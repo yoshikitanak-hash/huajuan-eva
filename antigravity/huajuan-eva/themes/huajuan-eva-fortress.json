@@ -1,0 +1,32 @@
+{
+  "id": "huajuan-eva-fortress",
+  "label": "EVA · 要塞都市",
+  "mode": "dark",
+  "seeds": {
+    "background": "#10191D",
+    "foreground": "#F3F1E8",
+    "primary": "#FF7947",
+    "primaryForeground": "#10191D",
+    "sidebar": "#0B1216",
+    "card": "#1A292F",
+    "link": "#8BD6E6",
+    "codeForeground": "#FF7947",
+    "homeGlow": "#FF794722",
+    "border": "#F3F1E829"
+  },
+  "syntax": {
+    "keyword": "#FF7947",
+    "string": "#8BD6E6",
+    "comment": "#A7BBC0"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/fortress.webp",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/fortress.webp",
+      "opacity": 0.32
+    }
+  }
+}
